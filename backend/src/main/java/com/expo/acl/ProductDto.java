@@ -1,4 +1,4 @@
-package com.expo.contracts.catalog;
+package com.expo.acl;
 
 import java.math.BigDecimal;
 

@@ -9,8 +9,8 @@ import java.math.BigDecimal;
 import java.util.UUID;
 
 /**
- * ✅ Entidad JPA separada del dominio. El dominio nunca conoce esta clase.
- * ⚠️ En Proyecto A, Product sería @Entity Y Aggregate al mismo tiempo — mezcla de responsabilidades.
+ *  Entidad JPA separada del dominio. El dominio nunca conoce esta clase.
+ *  En Proyecto A, Product sería @Entity Y Aggregate al mismo tiempo — mezcla de responsabilidades.
  */
 @Entity
 @Table(name = "products")

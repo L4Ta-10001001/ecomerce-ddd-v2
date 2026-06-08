@@ -1,7 +1,7 @@
 package com.expo.ordering.application.usecase;
 
-import com.expo.contracts.catalog.CatalogContract;
-import com.expo.contracts.catalog.ProductDto;
+import com.expo.acl.CatalogContract;
+import com.expo.acl.ProductDto;
 import com.expo.ordering.application.command.OrderItemCommand;
 import com.expo.ordering.application.command.PlaceOrderCommand;
 import com.expo.ordering.application.port.in.PlaceOrderUseCase;
@@ -12,7 +12,7 @@ import com.expo.ordering.domain.model.order.Order;
 import com.expo.ordering.domain.model.order.ProductSnapshot;
 import com.expo.ordering.domain.repository.OrderRepository;
 import com.expo.ordering.domain.valueobject.CustomerType;
-import com.expo.shared.contracts.events.OrderPlacedEvent;
+import com.expo.shared.events.OrderPlacedEvent;
 import com.expo.shared.domain.Currency;
 import com.expo.shared.domain.Money;
 import com.expo.shared.domain.Quantity;

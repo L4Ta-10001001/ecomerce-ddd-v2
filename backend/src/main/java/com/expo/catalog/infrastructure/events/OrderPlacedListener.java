@@ -8,7 +8,7 @@ import org.springframework.transaction.event.TransactionPhase;
 import org.springframework.transaction.event.TransactionalEventListener;
 
 import com.expo.catalog.application.port.in.ReserveStockUseCase;
-import com.expo.shared.contracts.events.OrderPlacedEvent;
+import com.expo.shared.events.OrderPlacedEvent;
 
 @Component
 public class OrderPlacedListener {

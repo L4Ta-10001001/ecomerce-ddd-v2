@@ -1,4 +1,4 @@
-package com.expo.shared.contracts.events;
+package com.expo.shared.events;
 
 import java.util.List;
 import java.util.UUID;

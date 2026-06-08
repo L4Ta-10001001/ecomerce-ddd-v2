@@ -5,7 +5,7 @@ import com.expo.ordering.application.port.out.DomainEventPublisher;
 import com.expo.ordering.domain.exception.OrderNotFoundException;
 import com.expo.ordering.domain.model.order.Order;
 import com.expo.ordering.domain.repository.OrderRepository;
-import com.expo.shared.contracts.events.OrderCancelledEvent;
+import com.expo.shared.events.OrderCancelledEvent;
 import org.springframework.transaction.annotation.Transactional;
 
 import java.util.List;

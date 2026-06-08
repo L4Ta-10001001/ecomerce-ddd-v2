@@ -9,9 +9,8 @@ import org.springframework.context.annotation.Configuration;
 
 import java.math.BigDecimal;
 import java.util.UUID;
-
 /**
- * ✅ Siembra datos de prueba al iniciar la aplicación.
+ *  Siembra datos de prueba al iniciar la aplicación.
  *    Usa directamente la entidad JPA — la capa de dominio no participa en el seeding.
  */
 @Configuration

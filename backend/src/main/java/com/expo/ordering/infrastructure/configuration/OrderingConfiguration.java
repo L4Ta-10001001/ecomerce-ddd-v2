@@ -1,6 +1,6 @@
 package com.expo.ordering.infrastructure.configuration;
 
-import com.expo.contracts.catalog.CatalogContract;
+import com.expo.acl.CatalogContract;
 import com.expo.ordering.application.port.in.CancelOrderUseCase;
 import com.expo.ordering.application.port.in.GetOrderByIdUseCase;
 import com.expo.ordering.application.port.in.PlaceOrderUseCase;
